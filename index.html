@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dimitris Panagiotis Kokranis | Engineering portfolio</title>
+  <meta name="description" content="Warehouse automation, robotics interests and software projects by Dimitris Panagiotis Kokranis.">
+  <style>
+    :root { color-scheme: light; --paper: #faf9f4; --ink: #173c34; --line: #c6d1c5; --accent: #245d45; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.6 'DM Sans',system-ui,sans-serif; }
+    a { color: var(--accent); text-underline-offset: .23em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid #995500; outline-offset: 4px; }
+    .wrap { max-width: 70rem; margin: auto; padding: 0 clamp(1.25rem,5vw,4rem); }
+    header, nav, .links { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem; }
+    header { justify-content: space-between; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+    .mark { font: bold 1.5rem Georgia,serif; text-decoration: none; }
+    nav a, .links a { font-size: .94rem; font-weight: 600; }
+    .hero { display: grid; grid-template-columns: 3fr 2fr; gap: 3rem; padding: clamp(3rem,8vw,7rem) 0; align-items: end; }
+    h1,h2,h3,p { margin: 0; }
+    h1,h2 { font-family: 'Instrument Serif',Georgia,serif; font-weight: 400; }
+    h1 { font-size: clamp(3rem,6.6vw,5.75rem); line-height: 1; letter-spacing: -.055em; }
+    .meta { font: .78rem/1.5 'IBM Plex Mono',monospace; color: #475f53; margin-bottom: .8rem; }
+    .intro p { margin-bottom: 1rem; }
+    section.band { border-top: 1px solid var(--line); padding: 2.5rem 0; display: grid; grid-template-columns: 1fr 2fr; gap: 2.5rem; }
+    h2 { font-size: clamp(1.8rem,3vw,2.7rem); line-height: 1.15; letter-spacing: -.035em; }
+    h3 { font-size: 1.12rem; margin-bottom: .25rem; }
+    article + article { border-top: 1px solid var(--line); padding-top: 1.25rem; margin-top: 1.25rem; }
+    article a { display: inline-block; margin-top: .5rem; }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; }
+    @media(max-width: 700px) { .hero,section.band { grid-template-columns: 1fr; gap: 1.4rem; } nav { gap: .75rem; } }
+  </style>
+</head>
+<body><div class="wrap">
+<header><a class="mark" href="#about" aria-label="Dimitris Kokranis, introduction">DK.</a><nav aria-label="Portfolio"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero" id="about"><div><p class="meta">Software commissioning engineer<br>Athens, Greece</p><h1>Dimitris<br>Panagiotis<br>Kokranis</h1></div>
+<div class="intro"><p>I commission warehouse control software at LAS Solutions for KNAPP automation projects. My work takes me from modelling picking stations on Linux servers to troubleshooting interfaces during a warehouse launch.</p><p>I’m interested in how teams of robots plan and coordinate when conditions change on the warehouse floor.</p><div class="links"><a href="Dimitris_Kokranis_Robotics_PhD_CV.pdf">Download CV (PDF)</a><a href="https://github.com/Dimitris2031">GitHub</a></div></div></section>
+<section class="band" id="experience"><div><h2>Warehouse automation</h2><p class="meta">LAS Solutions<br>December 2025 – present</p></div><div>
+<article><h3>Magnum · Laagri, Estonia</h3><p>During a 20-day assignment, I monitored errors on night shifts through the warehouse’s successful go-live. I fixed an SQL integration issue by enforcing the custom warehouse management system’s 20-character limit on outgoing values.</p></article>
+<article><h3>PROSYFAPE · Aspropyrgos, Greece</h3><p>Over six months, I set up the sandbox, completed station modelling and configured control and picking processes. I later helped site engineers troubleshoot printing, volumetric data and messages exchanged with the host through the KiSoft One API.</p></article>
+<article><h3>PEIFASYN · Metamorfosi, Greece</h3><p>I spent about a month configuring printing and helping the commissioning team set up warehouse processes ahead of launch.</p></article>
+</div></section>
+<section class="band" id="projects"><h2>Software projects</h2><div>
+<article><h3>Solar Savvy</h3><p>As a full-stack engineer at ALTEN UK Innovation Lab, I worked on the web application for assessing solar potential across UK rooftops, car parks and fields. My contributions included React components, form validation and backend error handling. The lab’s technical article credits me as a project team member.</p><a href="https://medium.com/alten-uk-innovation-lab/solar-savvy-harnessing-machine-learning-for-optimal-solar-energy-deployment-in-the-uk-ee8093371604">Read the Solar Savvy article ↗</a></article>
+<article><h3>Yfageo</h3><p>I rebuilt a WordPress website as a responsive React application with a Node.js and Koa backend. I migrated the content, implemented navigation and REST endpoints, and deployed the finished site.</p><a href="https://yfageo.com/">Visit Yfageo ↗</a></article>
+</div></section>
+<section class="band"><h2>Education</h2><div><h3>Coventry University</h3><p>BSc (Hons) Computer Science with Placement, First-Class Honours, 2025. I completed my industrial placement at ALTEN as an Innovation Engineer.</p></div></section>
+</main><footer id="contact"><p class="meta">Contact</p><div class="links"><a href="mailto:Dimitriskokranis21@gmail.com">Dimitriskokranis21@gmail.com</a><a href="https://www.linkedin.com/in/dimitris-kokranis/">LinkedIn ↗</a></div></footer>
+</div></body></html>
